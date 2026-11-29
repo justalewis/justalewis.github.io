@@ -1,0 +1,12 @@
+Making your own work accessible
+ENGL&235 · Google Docs
+Headings
+Use the Styles menu to apply Heading 1, Heading 2, and so on. Do not make a heading by enlarging or bolding plain text. Keep the levels in order.
+Images
+Right-click an image and choose Alt text. Describe what the image shows and why it is there. Leave alt text blank only for purely decorative images.
+Link text
+Unclear: Click here Clear: Plain Language Guide, Digital.gov
+Color and contrast
+Use dark text on a light background, or the reverse. Do not use color alone to carry meaning. Check small text especially.
+Lists and tables
+Use real bulleted and numbered lists. Give a table a header row. Keep tables for data, not layout.
