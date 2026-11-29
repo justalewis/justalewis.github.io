@@ -166,7 +166,7 @@ window.PROJECTS = [
     github: "https://github.com/justalewis/wacc-doi-tool", doi: "10.5281/zenodo.23600053", live: "", posts: []
   },
   {
-    slug: "online-teaching", href: "online-teaching/", title: "Online Teaching Portfolio", year: 2026, status: "Draft", plate: "paper",
+    slug: "online-teaching", href: "online-teaching/", title: "Online Teaching Portfolio", year: 2026, status: "Live", plate: "paper",
     tagline: "Teaching writing online, asynchronously.",
     summary: "A portfolio of online asynchronous composition and technical writing courses: course tours, regular and substantive interaction, feedback systems, accessible design, syllabi and student evaluations.",
     stack: ["Static HTML", "Canvas LMS", "GitHub Pages"],
