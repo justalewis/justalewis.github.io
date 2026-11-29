@@ -164,6 +164,13 @@ window.PROJECTS = [
     summary: "Two steps: generate a metadata deposit that registers DOIs, then a resources-only deposit that binds a pasted Works Cited to an existing DOI. It deposits nothing and stores nothing; staff upload the XML.",
     stack: ["Python", "Flask", "Crossref XSD"],
     github: "https://github.com/justalewis/wacc-doi-tool", doi: "10.5281/zenodo.23600053", live: "", posts: []
+  },
+  {
+    slug: "online-teaching", href: "online-teaching/", title: "Online Teaching Portfolio", year: 2026, status: "Draft", plate: "paper",
+    tagline: "Teaching writing online, asynchronously.",
+    summary: "A portfolio of online asynchronous composition and technical writing courses: course tours, regular and substantive interaction, feedback systems, accessible design, syllabi and student evaluations.",
+    stack: ["Static HTML", "Canvas LMS", "GitHub Pages"],
+    github: "", doi: "", live: "online-teaching/", posts: []
   }
 ];
 window.SITE = { substack: "https://justalewis.substack.com", github: "https://github.com/justalewis", linkedin: "https://www.linkedin.com/in/justin-lewis-qualitative/" };

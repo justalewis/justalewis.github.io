@@ -22,7 +22,7 @@ function plate(p, i) {
 function renderIndex() {
   links();
   document.getElementById("projects").innerHTML = PROJECTS.map((p, i) => `
-    <a class="card" href="project.html?p=${p.slug}">
+    <a class="card" href="${p.href ? esc(p.href) : "project.html?p=" + p.slug}">
       <div class="meta mono"><span>${pad(i + 1)} / ${pad(PROJECTS.length)}</span><span>${esc(p.status)}</span></div>
       ${plate(p, i)}
       <h2 class="display">${esc(p.title)}</h2>
