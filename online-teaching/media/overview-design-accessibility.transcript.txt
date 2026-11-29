@@ -1,8 +1,0 @@
-Design and accessibility
-How the courses are built so students can use them
-Videos
-I made and captioned the videos on this page. Each has captions on screen, a caption file and a transcript.
-Accessibility as a subject
-ENGL&235 students read an introduction to accessibility. They audit a Canvas course and write up what they find.
-Other choices
-Open-access readings in ENGL&101 and ENGL&102, and open educational resources in ENGL&235. Google Doc links open without a sign-in. In 2026 I audited my ENGL&101 and ENGL&235 shells and fixed what I found.

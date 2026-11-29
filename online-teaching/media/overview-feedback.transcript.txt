@@ -1,8 +1,0 @@
-Feedback and assessment
-Rubrics, personal Docs and AI policies
-Rubrics
-Nearly every graded item has an analytic rubric that students see before they start. Two ENGL&102 examples are open on the page: the Informed Consent Plan and The Interview.
-Google Docs and version history
-Step 1: I create each student's Doc and share it. Step 2: I comment inside the draft. Step 3: Version history shows how the draft changed.
-AI policy
-ENGL&102 restricts generative AI, with two exceptions. In ENGL&235, 15 percent of the grade comes from a project on revising AI output.
