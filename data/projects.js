@@ -22,7 +22,7 @@ window.PROJECTS = [
     tagline: "DOIs and reference lists for Rhet/Comp journals.",
     summary: "A free service that helps journals in rhetoric and composition register DOIs with Crossref and deposit the reference lists that belong to them, so the field's scholarship enters the citation record as a source and not only as a destination. A sister site to Pinakes.",
     stack: ["Crossref API", "Custom scrapers", "Crossref deposit XML", "Pinakes"],
-    github: "", live: "https://eunomiaslabors.xyz", doi: "",
+    github: "", live: "https://eunomiaslabors.xyz", doi: "10.5281/zenodo.23622080",
     details: [
       ["The problem", "A survey of 49 journals in rhetoric and composition and technical communication found 52,060 records registered with Crossref, of which 16,804 (a little under a third) carry deposited references. Twelve journals have no Crossref presence at all, and nine register DOIs but have deposited no reference lists. College English and CCC have no deposited citations for anything before 2000. Without those lists, every quantitative account of who cites whom in the field works from a record with the gaps already built in."],
       ["The labor", "Hand-keying twenty to forty references for every article in a back catalog is more than a volunteer editorial staff can absorb. Eunomia's Labors takes that work on: a scraper tuned to each journal's archive extracts the references, matches them to existing DOIs where possible, and produces a validated deposit file after a hand audit."],
