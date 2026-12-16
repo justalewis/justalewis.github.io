@@ -43,6 +43,7 @@ def clean(h):
 
 
 def video(slug, label):
+    return ""  # videos removed from the site, December 2026
     base = f"../media/el-{slug}"
     tx = os.path.join(SITE, "media", f"el-{slug}.transcript.txt")
     paras = [p.strip() for p in open(tx, encoding="utf8").read().split("\n\n") if p.strip()]

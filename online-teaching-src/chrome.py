@@ -61,7 +61,7 @@ def masthead(prefix, current=None, group=None):
     cur_group = group or (INFO[current]["gk"] if current in INFO else None)
     cur = ' aria-current="page"' if current == "index" else ""
     out = [f'<header class="masthead" id="top"><div class="masthead-inner">'
-           f'<a class="wordmark" href="{prefix}index.html"{cur}><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-sprout"/></svg>'
+           f'<a class="wordmark" href="{prefix}index.html"{cur}><span class="glyph" aria-hidden="true" title="&pi;&alpha;&iota;&delta;&epsilon;&#943;&alpha; (paideia): education, the formation of a person">&Pi;</span>'
            f'<span><span class="name">Justin Lewis</span><span class="sub">Online teaching portfolio &middot; Olympic College English</span></span></a>'
            f'<nav class="nav" aria-label="Portfolio">']
     for gk, gl, gb, items in GROUPS:
