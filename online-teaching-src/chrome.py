@@ -11,7 +11,7 @@ SITE = os.path.normpath(os.path.join(HERE, "..", "online-teaching"))
 # Three groups, so the top level of the site stays at three menus plus Find.
 GROUPS = [
     ("teaching", "Courses", "The courses I teach and how I build them.", [
-        ("philosophy", "Philosophy", "How I set up a week, write rubrics and handle equity and AI."),
+        ("philosophy", "Philosophy", "My teaching philosophy for community college writing courses."),
         ("course-tour", "Course tour", "Sample Start Here pages, a consent plan, a week of work and a user manual."),
         ("evidence-literacy", "Evidence Literacy", "My Winter 2027 ENGL&102 course and six samples from it."),
         ("syllabi", "Syllabi", "The Fall 2026 ENGL&102 syllabus."),
@@ -21,9 +21,8 @@ GROUPS = [
         ("feedback", "Feedback", "A sample comment, my rubrics and how I use Process Replay."),
         ("design-accessibility", "Access and inclusion", "Captioned videos, extensions and student support."),
     ]),
-    ("evidence", "Evidence", "Student survey results, my teaching record and my CV.", [
+    ("evidence", "Evidence", "Student survey results and my CV.", [
         ("evidence", "What students say", "Survey results and comments from 28 sections."),
-        ("record", "Teaching record", "The certifications I have finished, the sections I have taught, and my awards and grants."),
         ("cv", "CV", "My CV as a web page and a PDF."),
     ]),
 ]

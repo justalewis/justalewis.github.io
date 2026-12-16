@@ -62,8 +62,7 @@
   /* ---------- Routes ---------- */
   var ROUTES = {
     quick: { name: "Ten minutes", steps: ["philosophy", "course-tour"] },
-    support: { name: "Interaction and access", steps: ["rsi", "design-accessibility"] },
-    credentials: { name: "Credentials", steps: ["cv", "record"] }
+    support: { name: "Interaction and access", steps: ["rsi", "design-accessibility"] }
   };
   var main = $("main");
   try {

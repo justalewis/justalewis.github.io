@@ -11,6 +11,7 @@ Markers in the body:
 import os, re, html, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import chrome
+import charts
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.normpath(os.path.join(HERE, "..", "online-teaching"))
@@ -59,6 +60,10 @@ def transcript_macro(name):
     return '<details><summary>Read the transcript</summary><div class="transcript">' + "".join(f"<p>{html.escape(l)}</p>" for l in lines) + "</div></details>"
 
 def expand(body):
+    if "{{chart:" in body:
+        hm, st = charts.heat()
+        body = body.replace("{{chart:heat}}", hm).replace("{{chart:dumbbell}}", charts.dumbbell()).replace("{{chart:terms}}", charts.terms())
+        body = body.replace("{{stat:n}}", str(st["n"])).replace("{{stat:top}}", str(st["top"])).replace("{{stat:five}}", str(st["five"])).replace("{{stat:low}}", f'{st["low"][0]:.2f}')
     body = body.replace("{{map}}", chrome.map_block())
     body = re.sub(r"\{\{transcript:([a-z0-9-]+)\}\}", lambda m: transcript_macro(m.group(1)), body)
     body = re.sub(r"\{\{ico:([a-z-]+):([a-z]+)\}\}", lambda m: f'<span class="ico {m.group(2) if m.group(2)!="sage" else ""}">{ic(m.group(1))}</span>', body)
