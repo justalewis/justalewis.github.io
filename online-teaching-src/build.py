@@ -9,23 +9,13 @@ Markers in the body:
   {{video}}             walkthrough video block; renders only if media/walkthrough-<slug>.mp4 exists
 """
 import os, re, html, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import chrome
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.normpath(os.path.join(HERE, "..", "online-teaching"))
 
-PAGES = [  # slug, file, nav label
-    ("index", "index.html", "Home"),
-    ("philosophy", "philosophy.html", "Philosophy"),
-    ("course-tour", "course-tour.html", "Course tour"),
-    ("evidence-literacy", "evidence-literacy.html", "Evidence Literacy"),
-    ("rsi", "rsi.html", "Being present"),
-    ("feedback", "feedback.html", "Feedback"),
-    ("design-accessibility", "design-accessibility.html", "Access & inclusion"),
-    ("syllabi", "syllabi.html", "Syllabi"),
-    ("evidence", "evidence.html", "Students say"),
-    ("record", "record.html", "Record"),
-    ("cv", "cv.html", "CV"),
-]
+PAGES = [(s, s + ".html", chrome.INFO[s]["label"]) for s in chrome.ORDER]  # order follows the three nav groups
 
 # 24x24 hand-drawn-feeling line icons, stroke set in CSS
 ICONS = {
@@ -69,18 +59,11 @@ def transcript_macro(name):
     return '<details><summary>Read the transcript</summary><div class="transcript">' + "".join(f"<p>{html.escape(l)}</p>" for l in lines) + "</div></details>"
 
 def expand(body):
+    body = body.replace("{{map}}", chrome.map_block())
     body = re.sub(r"\{\{transcript:([a-z0-9-]+)\}\}", lambda m: transcript_macro(m.group(1)), body)
     body = re.sub(r"\{\{ico:([a-z-]+):([a-z]+)\}\}", lambda m: f'<span class="ico {m.group(2) if m.group(2)!="sage" else ""}">{ic(m.group(1))}</span>', body)
     body = re.sub(r"\{\{i:([a-z-]+)\}\}", lambda m: ic(m.group(1)), body)
     return body
-
-def nav(current):
-    out = []
-    for slug, f, label in PAGES:
-        cls = ' class="cv"' if slug == "cv" else ""
-        cur = ' aria-current="page"' if slug == current else ""
-        out.append(f'<a href="{f}"{cls}{cur}>{html.escape(label)}</a>')
-    return "".join(out)
 
 def parse(path):
     raw = open(path, encoding="utf8").read()
@@ -111,29 +94,29 @@ def page(i, slug, fname, label):
     meta, body = parse(src)
     title = html.escape(meta["title"])
     desc = html.escape(meta.get("desc", ""), quote=True)
-    n = f"{i+1:02d} / {len(PAGES)}"
-    prev = PAGES[i-1] if i > 0 else None
-    nxt = PAGES[i+1] if i < len(PAGES)-1 else None
-    pager = '<nav class="pager" aria-label="Page navigation">'
-    pager += (f'<a href="{prev[1]}">{ic("arrow-left")} {html.escape(prev[2])}</a>' if prev else "<span></span>")
-    pager += (f'<a href="{nxt[1]}">{html.escape(nxt[2])} {ic("arrow")}</a>' if nxt else "<span></span>")
-    pager += "</nav>"
     body = body.replace("{{video}}", video_block(slug, meta))
     body = expand(body)
+    body = chrome.ensure_ids(body)
+    body = chrome.wrap_tables(body)
+    has_video = os.path.exists(os.path.join(SITE, "media", f"walkthrough-{slug}.mp4"))
     if meta.get("raw") == "yes":
         head_html = ""
     else:
-        head_html = (f'<header class="page-head"><p class="kicker">Page {n}</p>'
-                     f'<h1>{meta["h1"]}</h1>' + (f'<p class="lede">{meta["lede"]}</p>' if meta.get("lede") else "") + '</header>')
+        mins = chrome.read_minutes(slug)
+        extra = " &middot; video walkthrough on this page" if has_video else ""
+        head_html = (f'<header class="page-head"><p class="kicker">{chrome.kicker_for(slug)}</p>'
+                     f'<h1>{meta["h1"]}</h1>' + (f'<p class="lede">{meta["lede"]}</p>' if meta.get("lede") else "")
+                     + (f'<p class="meta">{mins} min read{extra}</p>' if slug != "cv" else "") + '</header>')
+    pager = chrome.pager(slug) if slug != "index" else ""
     out = f'''<!doctype html>
 <html lang="en"><head><meta name="robots" content="noindex,nofollow"><script src="assets/gate.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | Justin Lewis, Online Teaching Portfolio</title>
-<meta name="description" content="{desc}"><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/ot.css"></head>
+<meta name="description" content="{desc}"><meta name="theme-color" content="#FCFBF8"><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/ot.css"></head>
 <body>{sprite()}<a class="skip" href="#main">Skip to content</a>
-<header class="masthead"><div class="masthead-inner"><a class="wordmark" href="index.html">{ic("sprout")}<span><span class="name">Justin Lewis</span><span class="sub">Online teaching portfolio &middot; Olympic College English</span></span></a>
-<nav class="nav" aria-label="Portfolio">{nav(slug)}</nav></div></header>
+{chrome.masthead("", slug)}
 <main id="main">{head_html}{body}{pager}</main>
-<footer class="foot"><div><span>Justin Lewis &middot; English, Olympic College &middot; <a href="mailto:justalewis1@gmail.com">justalewis1@gmail.com</a></span><span><a href="../index.html">The Receptaculum</a></span></div></footer>
+<footer class="foot"><div><span>Justin Lewis &middot; English, Olympic College &middot; <a href="mailto:justalewis1@gmail.com">justalewis1@gmail.com</a></span><span><a href="#top">Back to top</a> &middot; My main site: <a href="../index.html">The Receptaculum</a></span></div></footer>
+{chrome.script_tag("")}
 </body></html>
 '''
     open(os.path.join(SITE, fname), "w", encoding="utf8", newline="\n").write(out)
@@ -144,6 +127,8 @@ def main():
         if not os.path.exists(os.path.join(HERE, "content", f"{slug}.html")):
             print("skip (no content yet):", slug); continue
         print("built", page(i, slug, fname, label))
+    chrome.retrofit()
+    chrome.build_index()
     # inclusive.html now lives inside the Access & inclusion page; keep a redirect so old links work
     stub = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">'
             '<meta http-equiv="refresh" content="0; url=design-accessibility.html#inclusion"><title>Moved</title></head>'

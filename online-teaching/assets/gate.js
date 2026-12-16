@@ -19,8 +19,8 @@
   function build() {
     document.body.innerHTML =
       '<main style="max-width:26rem;margin:18vh auto 0;padding:0 16px;font-family:\'IBM Plex Sans\',system-ui,sans-serif;visibility:visible">' +
-      '<h1 style="font-size:1.4rem;margin:0 0 .5rem">Online Teaching Portfolio</h1>' +
-      '<p style="margin:0 0 1rem">This portfolio is private for now. Enter the password to continue.</p>' +
+      '<h1 style="font-size:1.4rem;margin:0 0 .5rem">Online teaching portfolio</h1>' +
+      '<p style="margin:0 0 1rem">This portfolio is private for now. Enter the password to continue. If you were sent the link without one, write to <a href=\"mailto:justalewis1@gmail.com\">justalewis1@gmail.com</a>.</p>' +
       '<form id="gate-form"><label for="gate-pw" style="display:block;margin-bottom:.25rem">Password</label>' +
       '<input id="gate-pw" type="password" autocomplete="off" style="width:100%;padding:.5rem;font:inherit;box-sizing:border-box">' +
       '<button type="submit" style="margin-top:.75rem;padding:.5rem 1rem;font:inherit;cursor:pointer">Enter</button>' +
@@ -34,13 +34,13 @@
           try { localStorage.setItem(KEY, HASH); } catch (e) {}
           location.reload();
         } else {
-          document.getElementById("gate-msg").textContent = "That password is not right.";
+          document.getElementById("gate-msg").textContent = "That password didn't work. Check for a typo and try again.";
         }
       });
     });
     document.getElementById("gate-pw").focus();
   }
 
-  if (!window.crypto || !crypto.subtle) { document.addEventListener("DOMContentLoaded", function () { document.body.innerHTML = "<p style='padding:2rem'>This page needs a secure (https) connection.</p>"; document.body.style.visibility = "visible"; }); return; }
+  if (!window.crypto || !crypto.subtle) { document.addEventListener("DOMContentLoaded", function () { document.body.innerHTML = "<p style='padding:2rem'>This page needs a secure connection. Open the link with https:// at the start.</p>"; document.body.style.visibility = "visible"; }); return; }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build); else build();
 })();
