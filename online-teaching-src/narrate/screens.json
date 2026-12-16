@@ -1,0 +1,4 @@
+{
+  "_help": "Overrides for the picture behind a line, keyed 'script-line' (for example '2-08'). Anything not listed here is worked out from the [bracketed cues] by screens.py (see cue-map.md). Fields: page (file under online-teaching/, e.g. 'philosophy.html' or 'exhibits/asg-consent.html'); then ONE of: heading (text of an h1-h4, start of it is enough), selector (a CSS selector), y (pixels from the top of the page), or nothing for the top of the page. Optional: nth (which match of the selector, from 0), offset (pixels of space above the target, default 80), click (a selector to click first, e.g. to open a details box). After editing, run: python screens.py 2   (or python screens.py --all) to take the pictures again.",
+  "2-08": {"page": "philosophy.html", "heading": "Where my administrative work fits"}
+}
