@@ -1,0 +1,142 @@
+{
+ "points": 100.0,
+ "rubric": [
+  {
+   "id": "_3870",
+   "points": 15.0,
+   "description": "Output documented",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_8199",
+     "points": 15.0,
+     "description": "Exceptional",
+     "long_description": "Full answer pasted and labeled with tool, version, date and prompt; cited in APA."
+    },
+    {
+     "id": "_6696",
+     "points": 13.0,
+     "description": "Proficient",
+     "long_description": "Documented with one detail missing."
+    },
+    {
+     "id": "_3136",
+     "points": 10.0,
+     "description": "Developing",
+     "long_description": "Output undocumented or uncited."
+    },
+    {
+     "id": "_8255",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  },
+  {
+   "id": "_3202",
+   "points": 40.0,
+   "description": "Claims separated and checked",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_425",
+     "points": 40.0,
+     "description": "Exceptional",
+     "long_description": "The answer is broken into discrete claims and each is checked against a source you found."
+    },
+    {
+     "id": "_8202",
+     "points": 34.0,
+     "description": "Proficient",
+     "long_description": "Most claims are checked."
+    },
+    {
+     "id": "_9564",
+     "points": 26.0,
+     "description": "Developing",
+     "long_description": "Few claims are checked."
+    },
+    {
+     "id": "_7670",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  },
+  {
+   "id": "_2359",
+   "points": 20.0,
+   "description": "Named sources verified",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_2195",
+     "points": 20.0,
+     "description": "Exceptional",
+     "long_description": "Every source the chatbot named is looked up, with what you found."
+    },
+    {
+     "id": "_9055",
+     "points": 17.0,
+     "description": "Proficient",
+     "long_description": "Some sources are checked."
+    },
+    {
+     "id": "_4845",
+     "points": 13.0,
+     "description": "Developing",
+     "long_description": "Named sources are not checked."
+    },
+    {
+     "id": "_7409",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  },
+  {
+   "id": "_2796",
+   "points": 25.0,
+   "description": "Reflection on use",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_8992",
+     "points": 25.0,
+     "description": "Exceptional",
+     "long_description": "Specific, honest judgment about where such a tool helps and where it misleads, tied to what you found."
+    },
+    {
+     "id": "_5325",
+     "points": 21.0,
+     "description": "Proficient",
+     "long_description": "Judgment is present but general."
+    },
+    {
+     "id": "_1026",
+     "points": 16.0,
+     "description": "Developing",
+     "long_description": "Little reflection."
+    },
+    {
+     "id": "_4173",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  }
+ ],
+ "due": "2027-02-22T07:59:00Z"
+}

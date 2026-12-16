@@ -1,0 +1,17 @@
+The AI Output Audit is the one assignment where you'll use a chatbot. You'll ask it your research question and then check what it tells you.
+
+Ask a chatbot your research question, or something close to it, and paste its full answer into your Doc.
+
+Label it as AI output, with the tool, the version, the date, and the prompt you used, and cite it in APA. The APA module shows you how.
+
+I'd take the answer apart into its separate claims first, so you can check each one on its own.
+
+Check every claim against a source you found yourself.
+
+If the chatbot named any sources, look each one up. Does it exist? And if it does, does it say what the chatbot says it says?
+
+Last, note what the answer left out. From your own reading, what would you expect to see that isn't there?
+
+Close with a short reflection: where would you trust a tool like this in your research, and where wouldn't you?
+
+Everything you write around the pasted answer has to be your own. Separating and checking the claims is 40 of the 100 points.

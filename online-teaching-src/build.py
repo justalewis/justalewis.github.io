@@ -17,6 +17,7 @@ PAGES = [  # slug, file, nav label
     ("index", "index.html", "Home"),
     ("philosophy", "philosophy.html", "Philosophy"),
     ("course-tour", "course-tour.html", "Course tour"),
+    ("evidence-literacy", "evidence-literacy.html", "Evidence Literacy"),
     ("rsi", "rsi.html", "Being present"),
     ("feedback", "feedback.html", "Feedback"),
     ("design-accessibility", "design-accessibility.html", "Access & inclusion"),

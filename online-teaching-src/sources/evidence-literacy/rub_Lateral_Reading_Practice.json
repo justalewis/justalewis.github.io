@@ -1,0 +1,108 @@
+{
+ "points": 75.0,
+ "rubric": [
+  {
+   "id": "_1381",
+   "points": 25.0,
+   "description": "Leaves the page",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_2672",
+     "points": 25.0,
+     "description": "Exceptional",
+     "long_description": "Every item shows searches that go outside the page, with the search terms recorded."
+    },
+    {
+     "id": "_9363",
+     "points": 21.0,
+     "description": "Proficient",
+     "long_description": "Most items show outside searches."
+    },
+    {
+     "id": "_9194",
+     "points": 16.0,
+     "description": "Developing",
+     "long_description": "Little movement beyond the original page."
+    },
+    {
+     "id": "_7172",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  },
+  {
+   "id": "_3540",
+   "points": 25.0,
+   "description": "Finds who is behind it",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_3648",
+     "points": 25.0,
+     "description": "Exceptional",
+     "long_description": "Names the author or organization and what they stand to gain or lose for each item."
+    },
+    {
+     "id": "_9546",
+     "points": 21.0,
+     "description": "Proficient",
+     "long_description": "Names the source of most items; motives are thin."
+    },
+    {
+     "id": "_4119",
+     "points": 16.0,
+     "description": "Developing",
+     "long_description": "Source identification is missing or guessed."
+    },
+    {
+     "id": "_9047",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  },
+  {
+   "id": "_1760",
+   "points": 25.0,
+   "description": "Verdict with a reason",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_7828",
+     "points": 25.0,
+     "description": "Exceptional",
+     "long_description": "Each verdict (trust, hold, distrust) is tied to something you found."
+    },
+    {
+     "id": "_1865",
+     "points": 21.0,
+     "description": "Proficient",
+     "long_description": "Verdicts are given, with reasons for most."
+    },
+    {
+     "id": "_9115",
+     "points": 16.0,
+     "description": "Developing",
+     "long_description": "Verdicts lack reasons."
+    },
+    {
+     "id": "_5549",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  }
+ ],
+ "due": "2027-01-18T07:59:00Z"
+}

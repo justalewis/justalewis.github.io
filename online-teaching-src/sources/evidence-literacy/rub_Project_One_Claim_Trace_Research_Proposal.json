@@ -1,0 +1,142 @@
+{
+ "points": 200.0,
+ "rubric": [
+  {
+   "id": "_9398",
+   "points": 70.0,
+   "description": "The claim and its trace",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_8311",
+     "points": 70.0,
+     "description": "Exceptional",
+     "long_description": "Four or more documented links back toward the origin, each with evidence, and clear notes on what changed along the way."
+    },
+    {
+     "id": "_4096",
+     "points": 60.0,
+     "description": "Proficient",
+     "long_description": "Three or four links, documented, with some notes on change."
+    },
+    {
+     "id": "_3926",
+     "points": 46.0,
+     "description": "Developing",
+     "long_description": "Fewer links or thin documentation."
+    },
+    {
+     "id": "_4331",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  },
+  {
+   "id": "_6187",
+   "points": 50.0,
+   "description": "The research question",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_3514",
+     "points": 50.0,
+     "description": "Exceptional",
+     "long_description": "A focused question that sits under the claim, can be answered with evidence, and fits the term."
+    },
+    {
+     "id": "_5750",
+     "points": 42.0,
+     "description": "Proficient",
+     "long_description": "A workable question that is somewhat broad."
+    },
+    {
+     "id": "_9801",
+     "points": 32.0,
+     "description": "Developing",
+     "long_description": "The question is a topic or cannot be researched."
+    },
+    {
+     "id": "_995",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  },
+  {
+   "id": "_4991",
+   "points": 50.0,
+   "description": "The plan",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_9894",
+     "points": 50.0,
+     "description": "Exceptional",
+     "long_description": "Specific plan for source types and one primary strand, with realistic obstacles."
+    },
+    {
+     "id": "_9284",
+     "points": 42.0,
+     "description": "Proficient",
+     "long_description": "A general plan with some specifics."
+    },
+    {
+     "id": "_1564",
+     "points": 32.0,
+     "description": "Developing",
+     "long_description": "The plan is vague or missing."
+    },
+    {
+     "id": "_9717",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  },
+  {
+   "id": "_3103",
+   "points": 30.0,
+   "description": "Writing and APA",
+   "long_description": null,
+   "ignore_for_scoring": null,
+   "criterion_use_range": false,
+   "ratings": [
+    {
+     "id": "_2702",
+     "points": 30.0,
+     "description": "Exceptional",
+     "long_description": "Clear, organized prose with correct APA citations and references."
+    },
+    {
+     "id": "_3636",
+     "points": 26.0,
+     "description": "Proficient",
+     "long_description": "Mostly clear; some APA errors."
+    },
+    {
+     "id": "_8943",
+     "points": 20.0,
+     "description": "Developing",
+     "long_description": "Unclear or APA largely missing."
+    },
+    {
+     "id": "_7957",
+     "points": 0.0,
+     "description": "Not yet",
+     "long_description": "Not yet present, or not yet doing what this criterion asks."
+    }
+   ]
+  }
+ ],
+ "due": "2027-01-25T07:59:00Z"
+}
