@@ -114,7 +114,7 @@ def page(i, slug, fname, label):
                      + (f'<p class="meta">{mins} min read{extra}</p>' if slug != "cv" else "") + '</header>')
     pager = chrome.pager(slug) if slug != "index" else ""
     out = f'''<!doctype html>
-<html lang="en"><head><meta name="robots" content="noindex,nofollow"><script src="assets/gate.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | Justin Lewis, Online Teaching Portfolio</title>
 <meta name="description" content="{desc}"><meta name="theme-color" content="#FCFBF8"><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/ot.css"></head>
 <body>{sprite()}<a class="skip" href="#main">Skip to content</a>
