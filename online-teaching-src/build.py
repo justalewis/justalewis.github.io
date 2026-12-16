@@ -122,8 +122,8 @@ def page(i, slug, fname, label):
     if meta.get("raw") == "yes":
         head_html = ""
     else:
-        head_html = (f'<header class="page-head"><p class="kicker">{n} &middot; {html.escape(meta["kicker"])}</p>'
-                     f'<h1>{meta["h1"]}</h1><p class="lede">{meta["lede"]}</p></header>')
+        head_html = (f'<header class="page-head"><p class="kicker">Page {n}</p>'
+                     f'<h1>{meta["h1"]}</h1>' + (f'<p class="lede">{meta["lede"]}</p>' if meta.get("lede") else "") + '</header>')
     out = f'''<!doctype html>
 <html lang="en"><head><meta name="robots" content="noindex,nofollow"><script src="assets/gate.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | Justin Lewis, Online Teaching Portfolio</title>

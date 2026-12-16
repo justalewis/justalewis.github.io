@@ -8,21 +8,21 @@ Written by `python screens.py`. Each spoken line gets one 1280x720 picture of th
 |---|---|---|---|---|
 | 1-01 | Hi, I'm Justin Lewis. I teach English... | Open index.html. Start with the top of the page showing your photo. | index.html, top of page | **exact** |
 | 1-02 | This portfolio is about the part of... | (none: stays as before) | index.html, top of page | **exact** |
-| 1-03 | I keep my online classes personal with... | Scroll to "Who I am and what I teach." | index.html, heading "Who I am and what I teach" | **exact** |
-| 1-04 | There are three courses here. ENGL&101 is... | Scroll to the three course cards. Pause on each. | index.html, heading "Three courses" | **exact** |
-| 1-05 | I've taught thirty-seven asynchronous sections at Olympic... | Scroll to "The basics." | index.html, heading "The basics" | **exact** |
-| 1-06 | With ten minutes, I'd start with my... | Scroll to "Where would you like to go?" | index.html, heading "Where would you like to go?" | **exact** |
-| 1-07 | Thanks for taking a look.... | (none: stays as before) | index.html, heading "Where would you like to go?" | **exact** |
+| 1-03 | I keep my online classes personal with... | Scroll to "Who I am and what I teach." | index.html, top of page | **guess**: heading "Who I am and what I teach" not found on index.html; showing the top of the page |
+| 1-04 | There are three courses here. ENGL&101 is... | Scroll to the three course cards. Pause on each. | index.html, top of page | **guess**: heading "Three courses" not found on index.html; showing the top of the page |
+| 1-05 | I've taught thirty-seven asynchronous sections at Olympic... | Scroll to "The basics." | index.html, top of page | **guess**: heading "The basics" not found on index.html; showing the top of the page |
+| 1-06 | With ten minutes, I'd start with my... | Scroll to "Where would you like to go?" | index.html, top of page | **guess**: heading "Where would you like to go?" not found on index.html; showing the top of the page |
+| 1-07 | Thanks for taking a look.... | (none: stays as before) | index.html, top of page | **exact** |
 
 ## 2. Philosophy (`walkthrough-philosophy`)
 
 | Line | Starts | Cue(s) | Picture | Notes |
 |---|---|---|---|---|
 | 2-01 | When I'm never in the room with... | Open philosophy.html at the top. | philosophy.html, top of page | **exact** |
-| 2-02 | I was a first-generation college student who... | Scroll to "Where this comes from." | philosophy.html, heading "Where this comes from" | **exact** |
-| 2-03 | Every week has one overview page that... | Scroll to "How a week is set up." | philosophy.html, heading "How a week is set up" | **exact** |
-| 2-04 | On Monday and Thursday mornings I go... | Scroll to "Checking in on students." | philosophy.html, heading "Checking in on students" | **exact** |
-| 2-05 | Students see the rubric before they start,... | Scroll to "Rubrics and my comments." | philosophy.html, heading "Rubrics and my comments" | **exact** |
+| 2-02 | I was a first-generation college student who... | Scroll to "Where this comes from." | philosophy.html, top of page | **guess**: heading "Where this comes from" not found on philosophy.html; showing the top of the page |
+| 2-03 | Every week has one overview page that... | Scroll to "How a week is set up." | philosophy.html, top of page | **guess**: heading "How a week is set up" not found on philosophy.html; showing the top of the page |
+| 2-04 | On Monday and Thursday mornings I go... | Scroll to "Checking in on students." | philosophy.html, top of page | **guess**: heading "Checking in on students" not found on philosophy.html; showing the top of the page |
+| 2-05 | Students see the rubric before they start,... | Scroll to "Rubrics and my comments." | philosophy.html, top of page | **guess**: heading "Rubrics and my comments" not found on philosophy.html; showing the top of the page |
 | 2-06 | Most of what I do about equity... | Scroll to "Course policies and equity." | philosophy.html, heading "Course policies and equity" | **exact** |
 | 2-07 | My rules on AI differ by course.... | Scroll to "AI in my courses." | philosophy.html, heading "AI in my courses" | **exact** |
 | 2-08 | Finally, as English coordinator I work on... | Scroll to the last section. | philosophy.html, heading "Where my administrative work fits" | **override**: override from screens.json |
@@ -49,7 +49,7 @@ Written by `python screens.py`. Each spoken line gets one 1280x720 picture of th
 | 4-04 | During the quarter, on Monday and Thursday... | Scroll to "During the quarter." | rsi.html, heading "During the quarter" | **exact** |
 | 4-05 | That plan also promises weekly announcements, and... | (none: stays as before) | rsi.html, heading "During the quarter" | **exact** |
 | 4-06 | The table matches each of the federal... | Scroll to the table. Move the cursor down each row as you speak. | rsi.html, table | **exact** |
-| 4-07 | If your team would like the whole... | Scroll to the note at the bottom. | rsi.html, heading "Next" | **guess**: "the note at the bottom" read as heading "Next" |
+| 4-07 | If your team would like the whole... | Scroll to the note at the bottom. | rsi.html, top of page | **guess**: "the note at the bottom" read as heading "Next"; heading "Next" not found on rsi.html; showing the top of the page |
 
 ## 5. Feedback (`walkthrough-feedback`)
 
@@ -72,7 +72,7 @@ Written by `python screens.py`. Each spoken line gets one 1280x720 picture of th
 | 6-04 | In ENGL&235, accessibility is also a subject.... | Scroll to "Accessibility as a subject." | design-accessibility.html, heading "Accessibility as a subject" | **exact** |
 | 6-05 | For inclusion, I write the extension policy... | Scroll to "Inclusion." | design-accessibility.html, heading "Inclusion" | **exact** |
 | 6-06 | My assignment sheets begin with the task,... | Click the Project One card and scroll the top of the sheet. | exhibits/asg-project1.html, top of page | **guess**: click "Project One card" matched the card "Project One: Research Site Proposal" |
-| 6-07 | Here's what one student said about the... | Return and scroll to the student comments. | design-accessibility.html, heading "What students have said" | **guess**: "the student comments" read as heading "What students have said" |
+| 6-07 | Here's what one student said about the... | Return and scroll to the student comments. | design-accessibility.html, top of page | **guess**: "the student comments" read as heading "What students have said"; heading "What students have said" not found on design-accessibility.html; showing the top of the page |
 
 ## 7. Syllabi (`walkthrough-syllabi`)
 
