@@ -18,7 +18,7 @@ GROUPS = [
     ]),
     ("students", "Students", "Keeping in touch, feedback on work and accessibility.", [
         ("rsi", "Being present", "My weekly review and my plan for regular and substantive interaction."),
-        ("feedback", "Feedback", "A sample comment, my rubrics and how I use Process Replay."),
+        ("feedback", "Feedback", "My rubrics, how I use Process Replay and my AI policy."),
         ("design-accessibility", "Access and inclusion", "Captioned videos, extensions and student support."),
     ]),
     ("evidence", "Evidence", "Student survey results and my CV.", [

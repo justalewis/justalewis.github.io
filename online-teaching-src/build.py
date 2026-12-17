@@ -116,7 +116,7 @@ def page(i, slug, fname, label):
     out = f'''<!doctype html>
 <html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | Justin Lewis, Online Teaching Portfolio</title>
-<meta name="description" content="{desc}"><meta name="theme-color" content="#FCFBF8"><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/ot.css"></head>
+<meta name="description" content="{desc}"><meta name="theme-color" content="#FCFBF8"><link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png?v=2"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2"><link rel="stylesheet" href="assets/ot.css"></head>
 <body>{sprite()}<a class="skip" href="#main">Skip to content</a>
 {chrome.masthead("", slug)}
 <main id="main">{head_html}{body}{pager}</main>
